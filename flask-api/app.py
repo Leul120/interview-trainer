@@ -6,6 +6,8 @@ from flask import Flask, request, jsonify
 from deepface import DeepFace
 from concurrent.futures import ThreadPoolExecutor
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Configure logging
